@@ -1,0 +1,16 @@
+{
+  "name": "solqora-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for Solqora API — OpenAI-compatible + Solana wallet",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["solqora", "openai", "llm", "solana", "ai"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
